@@ -17,4 +17,4 @@ Toronto-based developer who takes business software from requirements to live: *
 - **[precy](https://github.com/shahriar0247/precy)**: Rust/Tauri desktop app for low-latency Windows-to-Mac input sharing
 
 📍 Toronto · Canadian PR · Open to implementation, integration, ServiceNow / NetSuite / Power Platform, automation and AI integration roles
-📫 ahmedshahriar0247@gmail.com · [LinkedIn](https://www.linkedin.com/in/ahmed0247/)
+🌐 [ahmed7.com](https://ahmed7.com) · 📫 ahmedshahriar0247@gmail.com · [LinkedIn](https://www.linkedin.com/in/ahmed0247/)
